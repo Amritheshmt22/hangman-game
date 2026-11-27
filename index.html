@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hangman</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1 class="app-title">Hangman</h1>
+    <p class="app-subtitle">Guess the word, one letter at a time.</p>
+
+    <section class="game-card">
+      <p id="wordDisplay" class="word-display" aria-live="polite"></p>
+
+      <div class="status-row">
+        <span>Wrong guesses: <strong id="wrongCount">0 / 6</strong></span>
+        <span>Missed: <span id="missedLetters" class="missed-letters">none</span></span>
+      </div>
+
+      <p id="message" class="message" role="status"></p>
+
+      <div id="letters" class="letters"></div>
+
+      <button id="newGameBtn" class="btn btn-primary" type="button">New Game</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
