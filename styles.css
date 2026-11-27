@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(150deg, #232526 0%, #414345 100%);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.app {
+  width: 100%;
+  max-width: 520px;
+}
+
+.app-title {
+  color: #ffffff;
+  font-size: 1.9rem;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.app-subtitle {
+  color: rgba(255, 255, 255, 0.75);
+  text-align: center;
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.game-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px 24px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.word-display {
+  font-family: 'Courier New', monospace;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 6px;
+  color: #232526;
+  margin-bottom: 18px;
+  word-break: break-all;
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.missed-letters {
+  font-weight: 700;
+  color: #c0392b;
+  letter-spacing: 2px;
+}
+
+.message {
+  min-height: 1.5em;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.message.win {
+  color: #1e8449;
+}
+
+.message.lose {
+  color: #c0392b;
+}
+
+.letters {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.letter-btn {
+  border: 1px solid #ccc;
+  background: #f6f6f6;
+  border-radius: 6px;
+  padding: 9px 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #232526;
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.letter-btn:hover:not(:disabled) {
+  background: #e2e2e2;
+}
+
+.letter-btn:disabled {
+  background: #dcdcdc;
+  color: #aaa;
+  cursor: default;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: #232526;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #000000;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 24px 14px;
+  }
+
+  .app-title {
+    font-size: 1.5rem;
+  }
+
+  .game-card {
+    padding: 22px 14px;
+  }
+
+  .word-display {
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+  }
+
+  .letters {
+    grid-template-columns: repeat(7, 1fr);
+  }
+}
